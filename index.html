@@ -24,7 +24,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="theme.css?v=4">
-  <link rel="stylesheet" href="work-scrapbook.css?v=5">
+  <link rel="stylesheet" href="work-scrapbook.css?v=6">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -94,86 +94,67 @@
     </section>
 
 
-    <section class="work section scrapbook-work" id="work" data-work-design="scrapbook-v3" aria-labelledby="selected-work-title">
+    <section class="work section scrapbook-work" id="work" data-work-design="minimal-v1" aria-labelledby="selected-work-title">
       <div class="section-label"><span>02</span> PROBLEMS I’M WORKING ON</div>
-      <div class="work-heading">
-        <div class="work-heading-copy">
-          <h2 id="selected-work-title">Selected work</h2>
-          <p>IDEAS &nbsp;·&nbsp; CODE &nbsp;·&nbsp; IMPACT</p>
-        </div>
-        <a class="work-see-all" href="#more-work">More experiments <span aria-hidden="true">↗</span></a>
-      </div>
+      <div class="work-heading"><h2 id="selected-work-title">Selected work</h2></div>
 
-      <div class="project-grid scrapbook-grid" aria-label="Featured projects">
-        <article class="project-card scrap-card scrap-bujhi" aria-labelledby="work-bujhi-title">
-          <div class="paper-punch" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <span class="scrap-tape tape-purple" aria-hidden="true"></span>
-          <div class="scrap-topline"><span class="scrap-index">01</span><span>EDTECH · SDG 4</span></div>
-          <div class="scrap-copy">
+      <div class="project-grid minimal-project-grid" id="more-work" aria-label="Projects">
+        <article class="project-card minimal-project-card" aria-labelledby="work-bujhi-title">
+          <div class="project-identity">
+            <img class="project-logo" src="assets/project-logos/bujhi.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
             <h3 id="work-bujhi-title">Bujhi</h3>
-            <p class="scrap-tagline">Less memorizing.<br>More understanding.</p>
-            <p class="scrap-description">Learning that goes beyond the textbook.</p>
-            </div>
-          <a class="scrap-open" href="https://www.bujhi.page/" target="_blank" rel="noopener noreferrer" aria-label="Explore Bujhi (opens in new tab)">Explore project <span aria-hidden="true">→</span></a>
-          <img class="scrap-art" src="assets/work-bujhi.svg" alt="" loading="lazy" decoding="async">
-        </article>
-
-        <article class="project-card scrap-card scrap-health" aria-labelledby="work-health-title">
-          <span class="scrap-tape tape-blue" aria-hidden="true"></span>
-          <div class="scrap-topline"><span class="scrap-index">02</span><span>ACADEMIC BUILD · HEALTHTECH</span></div>
-          <div class="scrap-copy">
-            <h3 id="work-health-title">Healthcare<br>Central</h3>
-            <p class="scrap-tagline">Care, easier to find.</p>
-            <p class="scrap-description">Find doctors, medicines, caregivers and emergency services.</p>
-            </div>
-          <a class="scrap-open" href="https://healthcare-system-m5q5.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Explore Healthcare Central (opens in new tab)">Explore project <span aria-hidden="true">→</span></a>
-          <img class="scrap-art" src="assets/work-health.svg" alt="" loading="lazy" decoding="async">
-          <span class="scrap-doodle health-heart" aria-hidden="true">♡</span>
-        </article>
-
-        <article class="project-card scrap-card scrap-comet" aria-labelledby="work-comet-title">
-          <div class="scrap-topline"><span class="scrap-index">03</span><span>DEVELOPER WORKSPACE</span></div>
-          <div class="scrap-copy">
-            <h3 id="work-comet-title">First Comet</h3>
-            <p class="scrap-tagline">Take your project<br>from first step to life.</p>
-            <p class="scrap-description">A warm workspace to plan, build and learn.</p>
-            </div>
-          <a class="scrap-open" href="https://firstcomet.awerminds.tech/" target="_blank" rel="noopener noreferrer" aria-label="Explore First Comet (opens in new tab)">Explore project <span aria-hidden="true">→</span></a>
-          <img class="scrap-art" src="assets/work-comet.svg" alt="" loading="lazy" decoding="async">
-          <span class="scrap-comet-star" aria-hidden="true">✧</span>
-        </article>
-
-        <article class="project-card scrap-card scrap-owl" aria-labelledby="work-owl-title">
-          <span class="scrap-clip" aria-hidden="true"></span>
-          <div class="scrap-topline"><span class="scrap-index">04</span><span>COURSE COMMUNICATION</span></div>
-          <div class="scrap-copy">
-            <h3 id="work-owl-title">Owl Post</h3>
-            <p class="scrap-tagline">Your courses.<br>Your community. One place.</p>
-            <p class="scrap-description">A simpler home for announcements, resources and course channels.</p>
-            </div>
-          <a class="scrap-open" href="https://awerminds.tech/owlpost/" target="_blank" rel="noopener noreferrer" aria-label="Explore Owl Post (opens in new tab)">Explore project <span aria-hidden="true">→</span></a>
-          <img class="scrap-art" src="assets/work-owl.svg" alt="" loading="lazy" decoding="async">
-          <span class="scrap-airmail" aria-hidden="true">↗</span>
-        </article>
-
-        <article class="project-card scrap-card scrap-lifehistory" aria-labelledby="work-lifehistory-title">
-          <span class="scrap-tape tape-sage" aria-hidden="true"></span>
-          <div class="scrap-topline"><span class="scrap-index">05</span><span>HISTORY · VISUAL ARCHIVE</span></div>
-          <div class="scrap-copy">
-            <h3 id="work-lifehistory-title">LifeHistory</h3>
-            <p class="scrap-tagline">Trace life.<br>Understand the story.</p>
-            <p class="scrap-description">An illustrated archive of the past, built around curiosity.</p>
           </div>
-          <a class="scrap-open" href="https://lifehistory.nusaibanusratzaman.me" target="_blank" rel="noopener noreferrer" aria-label="Explore LifeHistory (opens in new tab)">Explore project <span aria-hidden="true">→</span></a>
-          <img class="scrap-art" src="assets/work-lifehistory.svg" alt="" loading="lazy" decoding="async">
+          <p class="project-description">Interactive learning beyond textbooks.</p>
+          <a class="project-link" href="https://www.bujhi.page/" target="_blank" rel="noopener noreferrer" aria-label="Visit Bujhi (opens in new tab)">Visit website <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card minimal-project-card" aria-labelledby="work-health-title">
+          <div class="project-identity">
+            <img class="project-logo" src="assets/project-logos/healthcare.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <h3 id="work-health-title">Healthcare Central</h3>
+          </div>
+          <p class="project-description">Healthcare services in one place.</p>
+          <a class="project-link" href="https://healthcare-system-m5q5.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Healthcare Central (opens in new tab)">Visit website <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card minimal-project-card" aria-labelledby="work-comet-title">
+          <div class="project-identity">
+            <img class="project-logo" src="assets/project-logos/first-comet.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <h3 id="work-comet-title">First Comet</h3>
+          </div>
+          <p class="project-description">A workspace for beginner developers.</p>
+          <a class="project-link" href="https://firstcomet.awerminds.tech/" target="_blank" rel="noopener noreferrer" aria-label="Visit First Comet (opens in new tab)">Visit website <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card minimal-project-card" aria-labelledby="work-owl-title">
+          <div class="project-identity">
+            <img class="project-logo" src="assets/project-logos/owl-post.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <h3 id="work-owl-title">Owl Post</h3>
+          </div>
+          <p class="project-description">Course updates and resources.</p>
+          <a class="project-link" href="https://awerminds.tech/owlpost/" target="_blank" rel="noopener noreferrer" aria-label="Visit Owl Post (opens in new tab)">Visit website <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card minimal-project-card" aria-labelledby="work-lifehistory-title">
+          <div class="project-identity">
+            <img class="project-logo" src="assets/project-logos/life-history.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <h3 id="work-lifehistory-title">LifeHistory</h3>
+          </div>
+          <p class="project-description">A visual archive of life and history.</p>
+          <a class="project-link" href="https://lifehistory.nusaibanusratzaman.me" target="_blank" rel="noopener noreferrer" aria-label="Visit LifeHistory (opens in new tab)">Visit website <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card minimal-project-card" aria-labelledby="work-kishan-title">
+          <div class="project-identity">
+            <span class="project-logo kishan-mark" aria-hidden="true">ক</span>
+            <h3 id="work-kishan-title">Kishan Bari</h3>
+          </div>
+          <p class="project-description">Bangla-first soil and farming guidance.</p>
+          <a class="project-link" href="https://kishan-bari.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Kishan Bari (opens in new tab)">Visit website <span aria-hidden="true">↗</span></a>
         </article>
       </div>
 
-      <div class="work-after" id="more-work">
-        <div class="other-work">
-          <span class="other-work-label">ALSO EXPLORING</span>
-          <a href="https://kishan-bari.vercel.app/" target="_blank" rel="noopener noreferrer">Kishan Bari <small>AgriTech · Bangla-first soil guidance</small><span aria-hidden="true">↗</span></a>
-        </div>
+      <div class="work-after">
         <details class="work-process"><summary>How I approach a problem <span aria-hidden="true">↓</span></summary>
           <ol><li><b>Notice.</b> What feels unnecessarily difficult?</li><li><b>Question.</b> Who experiences the problem—and why?</li><li><b>Build.</b> What is the smallest useful intervention?</li><li><b>Learn.</b> What did reality prove wrong?</li></ol>
         </details>
